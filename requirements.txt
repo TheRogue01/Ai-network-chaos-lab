@@ -1,0 +1,9 @@
+streamlit
+plotly
+networkx
+pandas
+pytest
+anthropic
+httpx
+python-dotenv
+reportlab
