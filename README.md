@@ -4,9 +4,7 @@
 
 An interactive network simulation and diagnostic platform. It runs a small network of virtual servers and clients on your computer using **real TCP and UDP sockets**, breaks it on purpose in controlled ways, measures what happens, and lets an **AI agent** investigate the problem with real diagnostic tools, explain the likely cause, and propose a fix that **you approve** before anything changes. After the fix, the lab re-tests and compares before and after.
 
-> Built for a Computer Networks course. Everything runs on one computer over the loopback interface (127.0.0.1). It never touches your real network.
-
-**Author:** Ubaydullaev Abdulakhad · Computer Networks (Fall 2026), Sejong University · Assignment No. 4
+> Everything runs on one computer over the loopback interface (127.0.0.1). It never touches your real network.
 
 ## Why it is useful
 
