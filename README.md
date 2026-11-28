@@ -61,10 +61,6 @@ Agentic AI was used in two ways:
 - **History and reports:** everything is saved in SQLite. Compare experiments, export CSV, and generate PDF reports.
 - **Tested:** unit and integration tests, a one-command preflight (`selfcheck.py`), and acceptance tests for the five required scenarios.
 
-## Screenshots
-
-Screenshots of the running system are in the `screenshots/` folder.
-
 ## Architecture
 
 ```
@@ -199,7 +195,7 @@ chaos_lab/
   tests/                  automated tests (unit, integration, acceptance)
   docs/                   architecture, test plan, demo script, Wireshark guide, presentation, report, troubleshooting
   wireshark/              optional Wireshark dissector for the lab's TCP framing
-  data/  reports/  screenshots/
+  data/  reports/
 ```
 
 ## Testing

@@ -10,7 +10,6 @@
 
 ## 2. Evidence and documents
 
-- [ ] Screenshots 1 to 16 are in `screenshots/` (see `docs/SCREENSHOTS.md`)
 - [ ] `docs/TEST_PLAN.md` manual checklist filled in and signed
 - [ ] README reads correctly (open it in VS Code: Ctrl+Shift+V previews it)
 - [ ] Results tables in the report and slides are filled from your own runs
